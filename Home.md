@@ -1,3 +1,9 @@
+Contributor: [Third Sailor](http://www.thirdsailor.com/)<br />
+License: GNU (General Public License) v3.0<br />
+License URI: http://www.gnu.org/copyleft/gpl.html<br />
+<br />
+Wordpress Bangla is a simple, smart & easy plugin by which you can localize your Wordpress site in Bangla.<br />
+<br />
 <h2>== Description ==</h2>
 <br />
 Wordpress Bangla Pack is a simple, smart & easy plugin by which you can localize your Wordpress site in Bangla. It means that your whole site will appear in Bangla. Here I have used the best translation of each phrases & sentences to provide the best plugin to its users. If you ever think about a plugin to translate your Wordpress site in Bangla, you should not choose any other way except Wordpress Bangla Pack.<br />
