@@ -1,4 +1,4 @@
-Contributor: [Third Sailor](http://www.thirdsailor.com/)<br />
+Contributor: [Maksudur Rahman Maateen](http://www.ugcoder.com/)<br />
 License: GNU (General Public License) v3.0<br />
 License URI: http://www.gnu.org/copyleft/gpl.html<br />
 <br />
